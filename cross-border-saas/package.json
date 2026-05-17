@@ -1,0 +1,28 @@
+{
+  "name": "cross-border-saas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-border one-click dropshipping SaaS - MVP",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "dev:api": "npm run dev --workspace=@cbs/api",
+    "dev:web": "npm run dev --workspace=@cbs/web",
+    "db:migrate": "npm run migrate --workspace=@cbs/api",
+    "db:seed": "npm run seed --workspace=@cbs/api"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "prettier": "^3.3.3",
+    "@types/node": "^20.14.0"
+  }
+}
